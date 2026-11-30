@@ -2,7 +2,7 @@
   "skill": "data-science",
   "label": "Data Science",
   "count": 19,
-  "updated_at": "2026-11-23T17:44:13.683273+00:00",
+  "updated_at": "2026-11-30T18:47:40.967031+00:00",
   "jobs": [
     {
       "title": "Senior Backend Developer – Go & Kubernetes",
@@ -29,16 +29,10 @@
       "company_name": "DATATRONiQ"
     },
     {
-      "title": "Data Engineer III",
-      "link": "https://web3.career/data-engineer-iii-zinnia/156346",
-      "company_name": "Zinnia",
-      "description": "data science engineer aws"
-    },
-    {
-      "title": "Junior Data Scientist Summer 2027",
-      "link": "https://web3.career/junior-data-scientist-summer-2027-integra/156337",
-      "company_name": "Integra",
-      "description": "scientist data science junior"
+      "title": "Data Scientist",
+      "link": "https://web3.career/data-scientist-bitgo/100040",
+      "company_name": "Bitgo",
+      "description": "scientist data science bitcoin"
     },
     {
       "title": "Senior Data Engineer",
@@ -71,28 +65,46 @@
       "description": "scientist analyst data science"
     },
     {
-      "title": "Senior Data Scientist",
-      "link": "https://web3.career/senior-data-scientist-figure/156274",
-      "company_name": "Figure",
-      "description": "scientist data science senior"
-    },
-    {
       "title": "Intern Data Engineer",
       "link": "https://web3.career/intern-data-engineer-bitpanda/155471",
       "company_name": "Bitpanda",
       "description": "data science engineer intern"
     },
     {
-      "title": "Data Scientist",
-      "link": "https://web3.career/data-scientist-blockchain/156260",
-      "company_name": "Blockchain",
-      "description": "scientist data science blockchain"
+      "title": "Senior Data Scientist Research",
+      "link": "https://web3.career/senior-data-scientist-research-alpaca/156472",
+      "company_name": "Alpaca",
+      "description": "research scientist data science"
     },
     {
       "title": "Senior Data Engineer",
       "link": "https://web3.career/senior-data-engineer-bitgo/155363",
       "company_name": "Bitgo",
       "description": "data science engineer senior"
+    },
+    {
+      "title": "Data Engineer III",
+      "link": "https://web3.career/data-engineer-iii-zinnia/156346",
+      "company_name": "Zinnia",
+      "description": "data science engineer aws"
+    },
+    {
+      "title": "Junior Data Scientist Summer 2027",
+      "link": "https://web3.career/junior-data-scientist-summer-2027-integra/156337",
+      "company_name": "Integra",
+      "description": "scientist data science junior"
+    },
+    {
+      "title": "Senior Data Scientist",
+      "link": "https://web3.career/senior-data-scientist-figure/156274",
+      "company_name": "Figure",
+      "description": "scientist data science senior"
+    },
+    {
+      "title": "Data Scientist",
+      "link": "https://web3.career/data-scientist-blockchain/156260",
+      "company_name": "Blockchain",
+      "description": "scientist data science blockchain"
     },
     {
       "title": "Data Engineer",
@@ -105,18 +117,6 @@
       "link": "https://web3.career/sde-ii-data-engineer-inmobi/156166",
       "company_name": "Inmobi",
       "description": "data science engineer aws"
-    },
-    {
-      "title": "AWS Data Engineer Data Platm",
-      "link": "https://web3.career/aws-data-engineer-data-platform-zinnia/153973",
-      "company_name": "Zinnia",
-      "description": "data science engineer aws"
-    },
-    {
-      "title": "Sr. Data Analyst Compliance",
-      "link": "https://web3.career/sr-data-analyst-compliance-kraken/155801",
-      "company_name": "Kraken",
-      "description": "compliance non tech analyst"
     }
   ]
 }

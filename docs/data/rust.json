@@ -1,74 +1,68 @@
 {
   "skill": "rust",
   "label": "Rust",
-  "count": 15,
-  "updated_at": "2026-11-23T17:43:17.131306+00:00",
+  "count": 16,
+  "updated_at": "2026-11-30T18:46:27.334986+00:00",
   "jobs": [
     {
-      "title": "Software Engineer II Blockchain",
-      "link": "https://web3.career/software-engineer-ii-blockchain-circle/156450",
-      "company_name": "Circle",
-      "description": "engineer dev blockchain"
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=9558ab7c500e07eb04d64b05dcd990b467c5471fcb9fa81c1a4bc057f427789d&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6ImQyMjkxYTI2YzhiZDAyZjExZDhiMTExY2VhZTJmOGFhOTdkZjljODc1ZTM5NWIyOGI2NDA1MTRjNjczZDBmMzMiLCJwYWdlX2tleSI6Ijk1NThhYjdjNTAwZTA3ZWIwNGQ2NGIwNWRjZDk5MGI0NjdjNTQ3MWZjYjlmYTgxYzFhNGJjMDU3ZjQyNzc4OWQiLCJub25jZSI6IjFlMDk4MjM2NThlNDk1Yzk0MTM5ZmM2Y2M0YjdjYmU1In0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6MjYuNzI5WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--a977904160a3efdcafb060b7c7e1f1f04b959836&target=profile",
+      "company_name": "Remote Talent Cloud"
     },
     {
-      "title": "Senior Offensive Security Pentester Crypto and Digital Assets Senior Vice President",
-      "link": "https://web3.career/senior-offensive-security-pentester-crypto-and-digital-assets-senior-vice-president-citi/156402",
-      "company_name": "Citi",
-      "description": "finance non tech security"
+      "title": "Senior Backend Platm Engineer – FinOps IAM Blockchain",
+      "link": "https://web3.career/senior-backend-platform-engineer-finops-iam-blockchain-moonshot/156565",
+      "company_name": "Moonshot",
+      "description": "iam engineer security backend"
     },
     {
-      "title": "Software Engineer RUST London based",
-      "link": "https://web3.career/software-engineer-rust-london-based-elwoodtechnologies/156330",
-      "company_name": "Elwoodtechnologies",
-      "description": "engineer rust dev"
+      "title": "Software Engineer Node",
+      "link": "https://web3.career/software-engineer-node-matterlabs/156546",
+      "company_name": "Matter Labs",
+      "description": "engineer javascript node"
     },
     {
-      "title": "Software Engineer Golang London",
-      "link": "https://web3.career/software-engineer-golang-london-elwoodtechnologies/156329",
-      "company_name": "Elwoodtechnologies",
-      "description": "engineer golang dev"
+      "title": "Senior Rust Engineer Privacy",
+      "link": "https://web3.career/senior-rust-engineer-privacy-helius/156534",
+      "company_name": "Helius",
+      "description": "engineer rust senior"
     },
     {
-      "title": "Senior Blockchain Developer",
-      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
-      "company_name": "Lemon.io",
-      "description": "dev senior blockchain"
+      "title": "Senior Platm Engineer Infrastructure",
+      "link": "https://web3.career/senior-platform-engineer-infrastructure-helius/156533",
+      "company_name": "Helius",
+      "description": "infrastructure engineer senior"
     },
     {
-      "title": "BackEnd Developer Miami FL",
-      "link": "https://web3.career/backend-developer-miami-fl-coinroutes/156309",
-      "company_name": "CoinRoutes",
-      "description": "backend dev aws"
+      "title": "Senior Smart Contract Engineer — Ihsan Gold Token",
+      "link": "https://web3.career/senior-smart-contract-engineer-ihsan-gold-token-ihsan/155626",
+      "company_name": "Ihsan",
+      "description": "engineer senior ethereum"
     },
     {
-      "title": "Senior Blockchain Security Engineer",
-      "link": "https://web3.career/senior-blockchain-security-engineer-rain/156304",
-      "company_name": "Rain",
-      "description": "engineer security senior"
-    },
-    {
-      "title": "Staff Software Development Engineer AI Security Go Rust Python",
-      "link": "https://web3.career/staff-software-development-engineer-ai-security-go-rust-python-zscaler/156295",
+      "title": "Senior Staff Software Development Engineer Rust C++ Go + Networking",
+      "link": "https://web3.career/senior-staff-software-development-engineer-rust-c-go-networking-zscaler/156508",
       "company_name": "Zscaler",
-      "description": "ai engineer golang"
+      "description": "c c plus plus engineer"
+    },
+    {
+      "title": "Senior Software Development Engineer Rust C++ Go + Networking",
+      "link": "https://web3.career/senior-software-development-engineer-rust-c-go-networking-zscaler/156507",
+      "company_name": "Zscaler",
+      "description": "c c plus plus engineer"
+    },
+    {
+      "title": "Principal Software Development Engineer AI Security C++ Rust Go",
+      "link": "https://web3.career/principal-software-development-engineer-ai-security-c-rust-go-zscaler/156506",
+      "company_name": "Zscaler",
+      "description": "c c plus plus ai"
     },
     {
       "title": "Infrastructure Architect",
       "link": "https://web3.career/infrastructure-architect-okx/155941",
       "company_name": "Okx",
       "description": "infrastructure architecture blockchain"
-    },
-    {
-      "title": "Innovation Quant Developer Intern DeFi Corporate Development London",
-      "link": "https://web3.career/innovation-quant-developer-intern-defi-corporate-development-london-keyrock/156289",
-      "company_name": "Keyrock",
-      "description": "dev intern entry level"
-    },
-    {
-      "title": "DeFi Quant Trader Intern Credit London",
-      "link": "https://web3.career/defi-quant-trader-intern-credit-london-keyrock/156288",
-      "company_name": "Keyrock",
-      "description": "intern entry level trader"
     },
     {
       "title": "Quant Developer",
@@ -93,6 +87,18 @@
       "link": "https://web3.career/senior-software-engineer-trading-alpaca/99659",
       "company_name": "Alpaca",
       "description": "engineer senior dev"
+    },
+    {
+      "title": "Senior Software Engineer Market Data",
+      "link": "https://web3.career/senior-software-engineer-market-data-alpaca/99655",
+      "company_name": "Alpaca",
+      "description": "engineer senior dev"
+    },
+    {
+      "title": "Senior BackEnd Engineer Trading Platm",
+      "link": "https://web3.career/senior-back-end-engineer-trading-platform-blockchain/98044",
+      "company_name": "Blockchain",
+      "description": "backend engineer senior"
     }
   ]
 }

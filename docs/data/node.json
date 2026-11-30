@@ -2,61 +2,67 @@
   "skill": "node",
   "label": "Node.js",
   "count": 15,
-  "updated_at": "2026-11-23T17:43:34.137638+00:00",
+  "updated_at": "2026-11-30T18:46:58.201988+00:00",
   "jobs": [
     {
-      "title": "Staff Software Engineer AI Platm",
-      "link": "https://web3.career/staff-software-engineer-ai-platform-ripple/156370",
-      "company_name": "Ripple",
-      "description": "ai engineer dev"
-    },
-    {
-      "title": "Senior Blockchain Developer",
-      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
-      "company_name": "Lemon.io",
-      "description": "dev senior blockchain"
-    },
-    {
-      "title": "Lead Technical Product Manager Protocol Vision Chain",
-      "link": "https://web3.career/lead-technical-product-manager-protocol-vision-chain-bitpanda/155642",
-      "company_name": "Bitpanda",
-      "description": "protocol engineer lead"
-    },
-    {
-      "title": "Senior Software Engineer Mobile Backend",
-      "link": "https://web3.career/senior-software-engineer-mobile-backend-bitgo/110782",
-      "company_name": "Bitgo",
-      "description": "backend engineer mobile"
-    },
-    {
-      "title": "Senior Data Engineer",
-      "link": "https://web3.career/senior-data-engineer-bitgo/155363",
-      "company_name": "Bitgo",
-      "description": "data science engineer senior"
-    },
-    {
-      "title": "Head of Product crypto market infrastructure REMOTE",
-      "link": "https://web3.career/head-of-product-crypto-market-infrastructure-remote-node-amp-vector/156227",
-      "company_name": "Node &amp; Vector",
-      "description": "executive infrastructure remote"
-    },
-    {
-      "title": "Blockchain Technical Lead",
-      "link": "https://web3.career/blockchain-technical-lead-pipercompanies/156223",
-      "company_name": "Piper Companies",
-      "description": "lead tech lead blockchain"
-    },
-    {
-      "title": "Senior Software Engineer Production",
-      "link": "https://web3.career/senior-software-engineer-production-matterlabs/156182",
-      "company_name": "Matter Labs",
+      "title": "Senior Software Engineer",
+      "link": "https://web3.career/senior-software-engineer-animocabrands/156569",
+      "company_name": "Animoca Brands Limited",
       "description": "engineer senior dev"
     },
     {
-      "title": "Software Engineer II Frontend Developer Platm",
-      "link": "https://web3.career/software-engineer-ii-frontend-developer-platform-kraken/156175",
-      "company_name": "Kraken",
-      "description": "dev engineer front end"
+      "title": "Principal Software Engineer Blockchain Payments Global Banking Technology",
+      "link": "https://web3.career/principal-software-engineer-blockchain-payments-global-banking-technology-archer/156568",
+      "company_name": "Archer",
+      "description": "finance non tech engineer"
+    },
+    {
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
+    },
+    {
+      "title": "Senior Backend Platm Engineer – FinOps IAM Blockchain",
+      "link": "https://web3.career/senior-backend-platform-engineer-finops-iam-blockchain-moonshot/156565",
+      "company_name": "Moonshot",
+      "description": "iam engineer security backend"
+    },
+    {
+      "title": "AI Research Engineer MultiModal Agents",
+      "link": "https://web3.career/ai-research-engineer-multi-modal-agents-tether/156556",
+      "company_name": "Tether",
+      "description": "research ai engineer"
+    },
+    {
+      "title": "AI Research Engineer MultiModal Agents",
+      "link": "https://web3.career/ai-research-engineer-multi-modal-agents-tether/156555",
+      "company_name": "Tether",
+      "description": "research ai engineer"
+    },
+    {
+      "title": "AI Research Engineer MultiModal Agents",
+      "link": "https://web3.career/ai-research-engineer-multi-modal-agents-tether/156554",
+      "company_name": "Tether",
+      "description": "research ai engineer"
+    },
+    {
+      "title": "AI Research Engineer MultiModal Agents",
+      "link": "https://web3.career/ai-research-engineer-multi-modal-agents-tether/156553",
+      "company_name": "Tether",
+      "description": "research ai engineer"
+    },
+    {
+      "title": "Software Engineer Node",
+      "link": "https://web3.career/software-engineer-node-matterlabs/156546",
+      "company_name": "Matter Labs",
+      "description": "engineer javascript node"
+    },
+    {
+      "title": "Senior Legal Counsel – Commercial Contracts Web3 DeFi",
+      "link": "https://web3.career/senior-legal-counsel-commercial-contracts-web3-defi-zama/156527",
+      "company_name": "Zama",
+      "description": "legal senior remote"
     },
     {
       "title": "Senior Smart Contract Engineer — Ihsan Gold Token",
@@ -65,34 +71,28 @@
       "description": "engineer senior ethereum"
     },
     {
-      "title": "Senior DevOps Engineer",
-      "link": "https://web3.career/senior-devops-engineer-lista-dao/156035",
-      "company_name": "Lista DAO",
-      "description": "devops engineer senior"
+      "title": "Blockchain Infrastructure Engineer",
+      "link": "https://web3.career/blockchain-infrastructure-engineer-deltasystem-amp-software-inc/156519",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
     },
     {
-      "title": "Techical Support",
-      "link": "https://web3.career/techical-support-binance/155976",
-      "company_name": "Binance",
-      "description": "customer support aws blockchain"
+      "title": "Infrastructure Engineer Blockchain Expertise",
+      "link": "https://web3.career/infrastructure-engineer-blockchain-expertise-deltasystem-amp-software-inc/156518",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
     },
     {
-      "title": "Site Reliability Engineer",
-      "link": "https://web3.career/site-reliability-engineer-layerzerolabs/102994",
-      "company_name": "Layerzerolabs",
-      "description": "engineer reliability blockchain"
+      "title": "Senior Devops Engineer 100% Remote Worldwide",
+      "link": "https://web3.career/senior-devops-engineer-100-remote-worldwide-tether/156512",
+      "company_name": "Tether",
+      "description": "remote devops engineer"
     },
     {
-      "title": "Technical Account Manager Crypto",
-      "link": "https://web3.career/technical-account-manager-crypto-stripe/155892",
-      "company_name": "Stripe",
-      "description": "account manager sales non tech"
-    },
-    {
-      "title": "Blockchain Developer Web3",
-      "link": "https://web3.career/blockchain-developer-web3-divittechnologies-inc/155816",
-      "company_name": "Divit Technologies, Inc.",
-      "description": "dev blockchain ethereum"
+      "title": "Lead Technical Product Manager Protocol Vision Chain",
+      "link": "https://web3.career/lead-technical-product-manager-protocol-vision-chain-bitpanda/155642",
+      "company_name": "Bitpanda",
+      "description": "protocol engineer lead"
     }
   ]
 }

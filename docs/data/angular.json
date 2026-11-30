@@ -1,20 +1,32 @@
 {
   "skill": "angular",
   "label": "Angular",
-  "count": 15,
-  "updated_at": "2026-11-23T17:43:30.891173+00:00",
+  "count": 16,
+  "updated_at": "2026-11-30T18:46:56.246703+00:00",
   "jobs": [
     {
-      "title": "Senior Blockchain Developer",
-      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
-      "company_name": "Lemon.io",
-      "description": "dev senior blockchain"
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=f60f2ff9302877503c5018ec3e2ce2ae271b9bb61c795a6685bd4bab43f48687&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6IjgxNTYzODM3ZjZiOGYxY2FlMzJjMDM4OGUyMjAyYTk1MzBkOWY4MTVhYjIxNTg3YWUxN2ZjNzA1ZjljYzc4MWQiLCJwYWdlX2tleSI6ImY2MGYyZmY5MzAyODc3NTAzYzUwMThlYzNlMmNlMmFlMjcxYjliYjYxYzc5NWE2Njg1YmQ0YmFiNDNmNDg2ODciLCJub25jZSI6ImNjYTE4MGNkYTYwNmQ5MTI2YWRkNTFiNTI5MGE4ODQ2In0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6NTUuNzM5WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--f97e710ce1c4118e9a76853c6ff3b33f088b965b&target=profile",
+      "company_name": "Remote Talent Cloud"
+    },
+    {
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
     },
     {
       "title": "Senior Software Engineer I",
       "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
       "company_name": "Zinnia",
       "description": "engineer senior dev"
+    },
+    {
+      "title": "Senior Blockchain Developer",
+      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
+      "company_name": "Lemon.io",
+      "description": "dev senior blockchain"
     },
     {
       "title": "Blockchain Technical Lead",
@@ -87,12 +99,6 @@
       "link": "https://web3.career/software-engineering-talent-community-launchpadtechnologiesinc/153539",
       "company_name": "Launchpadtechnologiesinc",
       "description": "community manager non tech dev"
-    },
-    {
-      "title": "Senior Software Engineer Graphs",
-      "link": "https://web3.career/senior-software-engineer-graphs-chainalysis/153334",
-      "company_name": "Chainalysis",
-      "description": "engineer senior dev"
     }
   ]
 }

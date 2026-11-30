@@ -1,9 +1,15 @@
 {
   "skill": "kubernetes",
   "label": "Kubernetes",
-  "count": 19,
-  "updated_at": "2026-11-23T17:44:07.671152+00:00",
+  "count": 21,
+  "updated_at": "2026-11-30T18:47:34.152085+00:00",
   "jobs": [
+    {
+      "title": "Senior Developer:in (w/m/d)",
+      "description": "Senior Developer:in (w/m/d) — Plattform · hybrid, remote-first Landvergnügen bringt Reisemobil-Reisende und Gastgeber:innen auf Bauernhöfen zusammen in einem etablierten Einladungskonzept (seit 15 Jahren). Das Konzept besteht aus einer Buchungs-Plattform mit eigener App und Backend-Diensten für Gastgeberbetriebe. Wir bauen unser Inhouse-Dev-Team auf und suchen dich als Senior Developer:in für die Weiterentwicklung der Plattform auf Basis eines...",
+      "link": "https://berlinstartupjobs.com/engineering/senior-developerin-w-m-d-landvergnugen-gmbh/",
+      "company_name": "Landvergnügen"
+    },
     {
       "title": "Senior Backend Developer – Go & Kubernetes",
       "description": "DATATRONiQ ist ein Deep-Tech-Startup aus Deutschland für Industrial IoT und Edge AI. Als Senior Backend Developer baust Du die Go-Services für unsere Plattform. Sie reichen vom Datenstrom aus der Produktion bis zur Inferenz am Edge. Dein Code nimmt Telemetrie aus laufenden Maschinenparks auf, stößt ML-Pipelines an und liefert Erkenntnisse an das Dashboard. Alles läuft auf...",
@@ -29,70 +35,28 @@
       "company_name": "DATATRONiQ"
     },
     {
-      "title": "Software Engineer II Blockchain",
-      "link": "https://web3.career/software-engineer-ii-blockchain-circle/156450",
-      "company_name": "Circle",
-      "description": "engineer dev blockchain"
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=7b27588f5d37824cf564e7950a5bcfe93843b3a7a6999a17fda0e938a1645b90&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6Ijg3MDgwNWU5NmI1OTRkYWJiZjkzOTAyMTEzY2I4YzJkMjI1NTM3MzRlYTYzNzJmN2UzNDIyMjZmM2M3NDc3YTAiLCJwYWdlX2tleSI6IjdiMjc1ODhmNWQzNzgyNGNmNTY0ZTc5NTBhNWJjZmU5Mzg0M2IzYTdhNjk5OWExN2ZkYTBlOTM4YTE2NDViOTAiLCJub25jZSI6ImQzY2E0MmE0M2MyZmMwYzhmNDlhM2Q2ZDk2YjExZTI3In0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDc6MzMuNjY5WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--1a4e62bc29554e1f2de3a66e5230ad53fd9e1fda&target=profile",
+      "company_name": "Remote Talent Cloud"
     },
     {
-      "title": "DevOps Tech Lead",
-      "link": "https://web3.career/devops-tech-lead-r3/156418",
-      "company_name": "R3",
-      "description": "devops lead tech lead"
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
     },
     {
-      "title": "Staff Software Engineer AI Platm",
-      "link": "https://web3.career/staff-software-engineer-ai-platform-ripple/156370",
-      "company_name": "Ripple",
-      "description": "ai engineer dev"
-    },
-    {
-      "title": "Senior Staff Security Engineer Product Security",
-      "link": "https://web3.career/senior-staff-security-engineer-product-security-ripple/156367",
-      "company_name": "Ripple",
-      "description": "engineer security senior"
-    },
-    {
-      "title": "Senior Staff Security Engineer AI Security",
-      "link": "https://web3.career/senior-staff-security-engineer-ai-security-ripple/156366",
-      "company_name": "Ripple",
-      "description": "ai engineer security"
-    },
-    {
-      "title": "Senior Staff Security Engineer AI Security",
-      "link": "https://web3.career/senior-staff-security-engineer-ai-security-ripple/156365",
-      "company_name": "Ripple",
-      "description": "ai engineer security"
-    },
-    {
-      "title": "Senior Software Engineer RippleX Platm",
-      "link": "https://web3.career/senior-software-engineer-ripplex-platform-ripple/156363",
-      "company_name": "Ripple",
-      "description": "engineer senior dev"
-    },
-    {
-      "title": "Staff Cloud Architect",
-      "link": "https://web3.career/staff-cloud-architect-ripple/156359",
-      "company_name": "Ripple",
-      "description": "cloud engineer engineer architecture"
-    },
-    {
-      "title": "Senior Cloud Architect",
-      "link": "https://web3.career/senior-cloud-architect-ripple/156358",
-      "company_name": "Ripple",
-      "description": "cloud engineer engineer architecture"
-    },
-    {
-      "title": "Senior Fullstack Engineer AI Security",
-      "link": "https://web3.career/senior-fullstack-engineer-ai-security-zscaler/156347",
+      "title": "Staff DevOps Engineer AI Security",
+      "link": "https://web3.career/staff-devops-engineer-ai-security-zscaler/156548",
       "company_name": "Zscaler",
-      "description": "ai engineer full stack"
+      "description": "ai devops engineer"
     },
     {
-      "title": "Senior Staff Software Development Engineer",
-      "link": "https://web3.career/senior-staff-software-development-engineer-zscaler/106338",
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
       "company_name": "Zscaler",
-      "description": "engineer senior dev"
+      "description": "engineer full stack dev"
     },
     {
       "title": "Senior DevOps Engineer",
@@ -101,10 +65,52 @@
       "description": "devops engineer senior"
     },
     {
+      "title": "IT Senior DevSecOps Engineer London",
+      "link": "https://web3.career/it-senior-devsecops-engineer-london-b2c2/156538",
+      "company_name": "B2c2",
+      "description": "engineer senior aws"
+    },
+    {
+      "title": "Senior Rust Engineer Privacy",
+      "link": "https://web3.career/senior-rust-engineer-privacy-helius/156534",
+      "company_name": "Helius",
+      "description": "engineer rust senior"
+    },
+    {
+      "title": "Blockchain Infrastructure Engineer",
+      "link": "https://web3.career/blockchain-infrastructure-engineer-deltasystem-amp-software-inc/156519",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
+    },
+    {
+      "title": "Infrastructure Engineer Blockchain Expertise",
+      "link": "https://web3.career/infrastructure-engineer-blockchain-expertise-deltasystem-amp-software-inc/156518",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
+    },
+    {
+      "title": "Senior Devops Engineer 100% Remote Worldwide",
+      "link": "https://web3.career/senior-devops-engineer-100-remote-worldwide-tether/156512",
+      "company_name": "Tether",
+      "description": "remote devops engineer"
+    },
+    {
       "title": "Staff Software Development Engineer",
       "link": "https://web3.career/staff-software-development-engineer-zscaler/104108",
       "company_name": "Zscaler",
       "description": "engineer dev kubernetes"
+    },
+    {
+      "title": "Senior Staff Software Development Engineer Rust C++ Go + Networking",
+      "link": "https://web3.career/senior-staff-software-development-engineer-rust-c-go-networking-zscaler/156508",
+      "company_name": "Zscaler",
+      "description": "c c plus plus engineer"
+    },
+    {
+      "title": "Principal Software Development Engineer AI Security C++ Rust Go",
+      "link": "https://web3.career/principal-software-development-engineer-ai-security-c-rust-go-zscaler/156506",
+      "company_name": "Zscaler",
+      "description": "c c plus plus ai"
     },
     {
       "title": "Senior Java Backend Engineer — Asset Earn",
@@ -117,6 +123,12 @@
       "link": "https://web3.career/infrastructure-architect-okx/155941",
       "company_name": "Okx",
       "description": "infrastructure architecture blockchain"
+    },
+    {
+      "title": "Member of Technical Staff Inference Infrastructure",
+      "link": "https://web3.career/member-of-technical-staff-inference-infrastructure-hyperbolic/156492",
+      "company_name": "Hyperbolic",
+      "description": "infrastructure kubernetes"
     }
   ]
 }

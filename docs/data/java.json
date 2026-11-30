@@ -1,38 +1,38 @@
 {
   "skill": "java",
   "label": "Java",
-  "count": 15,
-  "updated_at": "2026-11-23T17:43:13.373499+00:00",
+  "count": 16,
+  "updated_at": "2026-11-30T18:46:17.531986+00:00",
   "jobs": [
     {
-      "title": "Senior Software Engineer RippleX Platm",
-      "link": "https://web3.career/senior-software-engineer-ripplex-platform-ripple/156363",
-      "company_name": "Ripple",
-      "description": "engineer senior dev"
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=1fa633670d191fe1c998669f721a345a48f461249291f97e703f0446c1cd7f71&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6ImFkNTM5ZjNhMzQzNWE2NmFmYjNiYjI4ZTM1MThlNzA4NzJjMTE4MmQ0Yzc2N2EzMzkzYmFhYzVmMjNiZTA5NjMiLCJwYWdlX2tleSI6IjFmYTYzMzY3MGQxOTFmZTFjOTk4NjY5ZjcyMWEzNDVhNDhmNDYxMjQ5MjkxZjk3ZTcwM2YwNDQ2YzFjZDdmNzEiLCJub25jZSI6IjFkMWM3YTU2ZDBiMWRjMDU5OWZkMjM2NWRhNThkZGU2In0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6MTYuNDQ5WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--6da5ba938f9f1fab6fa070398af2286fdd36c05d&target=profile",
+      "company_name": "Remote Talent Cloud"
     },
     {
-      "title": "Senior Software Engineer FullStack",
-      "link": "https://web3.career/senior-software-engineer-full-stack-ripple/156361",
-      "company_name": "Ripple",
-      "description": "engineer full stack senior"
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
     },
     {
-      "title": "Senior Staff Software Development Engineer",
-      "link": "https://web3.career/senior-staff-software-development-engineer-zscaler/106338",
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
       "company_name": "Zscaler",
-      "description": "engineer senior dev"
-    },
-    {
-      "title": "Software Engineer RUST London based",
-      "link": "https://web3.career/software-engineer-rust-london-based-elwoodtechnologies/156330",
-      "company_name": "Elwoodtechnologies",
-      "description": "engineer rust dev"
+      "description": "engineer full stack dev"
     },
     {
       "title": "Staff Software Engineer",
       "link": "https://web3.career/staff-software-engineer-zinnia/144788",
       "company_name": "Zinnia",
       "description": "engineer dev aws"
+    },
+    {
+      "title": "Staff Engineer",
+      "link": "https://web3.career/staff-engineer-zinnia/156505",
+      "company_name": "Zinnia",
+      "description": "engineer aws docker"
     },
     {
       "title": "Senior Software Engineer I",
@@ -59,6 +59,18 @@
       "description": "infrastructure architecture blockchain"
     },
     {
+      "title": "Staff Sr Staff Software Engineer Payment",
+      "link": "https://web3.career/staff-sr-staff-software-engineer-payment-okx/156490",
+      "company_name": "Okx",
+      "description": "engineer dev blockchain"
+    },
+    {
+      "title": "Software Engineer Card",
+      "link": "https://web3.career/software-engineer-card-okx/156489",
+      "company_name": "Okx",
+      "description": "engineer dev aws"
+    },
+    {
       "title": "Machine Learning Engineer II Backend",
       "link": "https://web3.career/machine-learning-engineer-ii-backend-inmobi/141988",
       "company_name": "Inmobi",
@@ -77,22 +89,16 @@
       "description": "engineer java senior"
     },
     {
-      "title": "Intern Java",
-      "link": "https://web3.career/intern-java-bitpanda/155374",
-      "company_name": "Bitpanda",
-      "description": "intern entry level java"
-    },
-    {
       "title": "Senior Software Engineer Trading",
       "link": "https://web3.career/senior-software-engineer-trading-alpaca/99659",
       "company_name": "Alpaca",
       "description": "engineer senior dev"
     },
     {
-      "title": "Senior Software Engineer – Developer Platm",
-      "link": "https://web3.career/senior-software-engineer-developer-platform-alpaca/156263",
-      "company_name": "Alpaca",
-      "description": "dev engineer senior"
+      "title": "Quantitative Software Engineer DV Commodities",
+      "link": "https://web3.career/quantitative-software-engineer-dv-commodities-dvtrading/155577",
+      "company_name": "Dvtrading",
+      "description": "quantitative engineer dev"
     }
   ]
 }

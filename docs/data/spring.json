@@ -1,7 +1,14 @@
 {
   "skill": "spring",
   "label": "Spring",
-  "count": 0,
-  "updated_at": "2026-11-23T17:43:44.642679+00:00",
-  "jobs": []
+  "count": 1,
+  "updated_at": "2026-11-30T18:47:17.301370+00:00",
+  "jobs": [
+    {
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=0cc686444af6c2d8290c71449701876fdcd5832778ccdd09a989d4786a84ace7&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6IjVmMTEyZTZjZDJhMzVmMWI4NmE5OTM1ZjZkMjMzOGFhNmM2MTgyNDM2NGRkNzczZGE4MGRkYTA2OWYxNWQ1M2UiLCJwYWdlX2tleSI6IjBjYzY4NjQ0NGFmNmMyZDgyOTBjNzE0NDk3MDE4NzZmZGNkNTgzMjc3OGNjZGQwOWE5ODlkNDc4NmE4NGFjZTciLCJub25jZSI6Ijc3YzA3MjBiOWNkNWRkYzkwYTczYjUwZGM0ZTVmNWVmIn0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDc6MTYuNzU2WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--3fcb828e6684ff9d1f68afcebb05ed78b3cee49a&target=profile",
+      "company_name": "Remote Talent Cloud"
+    }
+  ]
 }

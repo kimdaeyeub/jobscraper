@@ -2,7 +2,7 @@
   "skill": "python",
   "label": "Python",
   "count": 19,
-  "updated_at": "2026-11-23T17:43:09.241468+00:00",
+  "updated_at": "2026-11-30T18:46:10.031002+00:00",
   "jobs": [
     {
       "title": "Founding Principal Engineer (m/f/d)",
@@ -29,12 +29,6 @@
       "company_name": "DATATRONiQ"
     },
     {
-      "title": "Staff Software Development Engineer AI Security Go Rust Python",
-      "link": "https://web3.career/staff-software-development-engineer-ai-security-go-rust-python-zscaler/156295",
-      "company_name": "Zscaler",
-      "description": "ai engineer golang"
-    },
-    {
       "title": "Software Engineer Rust Python Asset Pricing Hedging",
       "link": "https://web3.career/software-engineer-rust-python-asset-pricing-hedging-bitpanda/150010",
       "company_name": "Bitpanda",
@@ -45,6 +39,12 @@
       "link": "https://web3.career/python-engineer-asset-pricing-hedging-bitpanda/103283",
       "company_name": "Bitpanda",
       "description": "engineer python aws"
+    },
+    {
+      "title": "Staff Software Development Engineer AI Security Go Rust Python",
+      "link": "https://web3.career/staff-software-development-engineer-ai-security-go-rust-python-zscaler/156295",
+      "company_name": "Zscaler",
+      "description": "ai engineer golang"
     },
     {
       "title": "Senior DevOps Engineer",

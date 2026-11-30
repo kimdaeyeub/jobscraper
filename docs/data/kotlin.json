@@ -2,8 +2,14 @@
   "skill": "kotlin",
   "label": "Kotlin",
   "count": 15,
-  "updated_at": "2026-11-23T17:43:25.709786+00:00",
+  "updated_at": "2026-11-30T18:46:34.863746+00:00",
   "jobs": [
+    {
+      "title": "Systems Build Intern Waterloo University 4+ only",
+      "link": "https://web3.career/systems-build-intern-waterloo-university-year-4-only-brave/156466",
+      "company_name": "Brave",
+      "description": "intern entry level crypto"
+    },
     {
       "title": "Senior Software Engineer Mobile React Native iOS Android",
       "link": "https://web3.career/senior-software-engineer-mobile-react-native-ios-android-bitgo/155364",
@@ -87,12 +93,6 @@
       "link": "https://web3.career/senior-mobile-engineer-card-payment-okx/154735",
       "company_name": "Okx",
       "description": "engineer mobile senior"
-    },
-    {
-      "title": "Senior Engineer Solana",
-      "link": "https://web3.career/senior-engineer-solana-r3/154536",
-      "company_name": "R3",
-      "description": "engineer senior crypto"
     }
   ]
 }

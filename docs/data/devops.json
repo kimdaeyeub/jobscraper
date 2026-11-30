@@ -1,9 +1,15 @@
 {
   "skill": "devops",
   "label": "DevOps",
-  "count": 16,
-  "updated_at": "2026-11-23T17:44:12.703749+00:00",
+  "count": 17,
+  "updated_at": "2026-11-30T18:47:39.374481+00:00",
   "jobs": [
+    {
+      "title": "Senior Developer:in (w/m/d)",
+      "description": "Senior Developer:in (w/m/d) — Plattform · hybrid, remote-first Landvergnügen bringt Reisemobil-Reisende und Gastgeber:innen auf Bauernhöfen zusammen in einem etablierten Einladungskonzept (seit 15 Jahren). Das Konzept besteht aus einer Buchungs-Plattform mit eigener App und Backend-Diensten für Gastgeberbetriebe. Wir bauen unser Inhouse-Dev-Team auf und suchen dich als Senior Developer:in für die Weiterentwicklung der Plattform auf Basis eines...",
+      "link": "https://berlinstartupjobs.com/engineering/senior-developerin-w-m-d-landvergnugen-gmbh/",
+      "company_name": "Landvergnügen"
+    },
     {
       "title": "Cloud & DevOps Engineer – Kubernetes, Edge & Cloud",
       "description": "DATATRONiQ ist ein Deep-Tech-Startup aus Deutschland für Industrial IoT und Edge AI. Als Cloud & DevOps Engineer verantwortest Du unsere Kubernetes-Landschaft – vom Edge-Cluster beim Kunden bis zur Cloud. Du sorgst dafür, dass unsere Go-Services, Dashboards und ML-Pipelines zuverlässig laufen. Dein Können entscheidet, wie verlässlich wir deployen und wie reibungslos unsere Plattform läuft. Wenn Du...",
@@ -11,16 +17,22 @@
       "company_name": "DATATRONiQ"
     },
     {
-      "title": "DevOps Tech Lead",
-      "link": "https://web3.career/devops-tech-lead-r3/156418",
-      "company_name": "R3",
-      "description": "devops lead tech lead"
+      "title": "Staff DevOps Engineer AI Security",
+      "link": "https://web3.career/staff-devops-engineer-ai-security-zscaler/156548",
+      "company_name": "Zscaler",
+      "description": "ai devops engineer"
     },
     {
       "title": "Senior DevOps Engineer",
       "link": "https://web3.career/senior-devops-engineer-dvtrading/150456",
       "company_name": "Dvtrading",
       "description": "devops engineer senior"
+    },
+    {
+      "title": "Senior Devops Engineer 100% Remote Worldwide",
+      "link": "https://web3.career/senior-devops-engineer-100-remote-worldwide-tether/156512",
+      "company_name": "Tether",
+      "description": "remote devops engineer"
     },
     {
       "title": "Senior DevOps Engineer",
@@ -39,6 +51,12 @@
       "link": "https://web3.career/senior-devops-engineer-localcoin/148996",
       "company_name": "Localcoin",
       "description": "devops engineer senior"
+    },
+    {
+      "title": "DevOps Tech Lead",
+      "link": "https://web3.career/devops-tech-lead-r3/156418",
+      "company_name": "R3",
+      "description": "devops lead tech lead"
     },
     {
       "title": "Software Engineer DevOps Bitnomial",
@@ -87,18 +105,6 @@
       "link": "https://web3.career/senior-devops-engineer-united-states-crypto-com/154962",
       "company_name": "Crypto.com",
       "description": "devops engineer senior"
-    },
-    {
-      "title": "Infrastructure Engineer DevOps",
-      "link": "https://web3.career/infrastructure-engineer-devops-ondofinance/154631",
-      "company_name": "Ondo Finance",
-      "description": "infrastructure devops engineer"
-    },
-    {
-      "title": "DevOps Engineer Infra",
-      "link": "https://web3.career/devops-engineer-infra-binance/154292",
-      "company_name": "Binance",
-      "description": "devops engineer aws"
     }
   ]
 }

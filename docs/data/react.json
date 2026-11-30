@@ -1,8 +1,8 @@
 {
   "skill": "react",
   "label": "React",
-  "count": 17,
-  "updated_at": "2026-11-23T17:43:26.699759+00:00",
+  "count": 18,
+  "updated_at": "2026-11-30T18:46:36.616353+00:00",
   "jobs": [
     {
       "title": "(Senior) Full-Stack Engineer (AI-Assisted 3D / CAD / BIM Development)",
@@ -17,40 +17,64 @@
       "company_name": "EMS Press"
     },
     {
-      "title": "Senior Software Engineer .NET C#",
-      "link": "https://web3.career/senior-software-engineer-net-c-ripple/156362",
-      "company_name": "Ripple",
-      "description": "c c sharp c plus plus"
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=2bd7ad465c46a7cd992810f68f3f3d206cab8b01f521df5f1f287cdcc69dffcf&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6IjQ2YzhkMTVkZDNlYjQwZjk1YjBiYjI0ODM5ODgxMDliODk5NjYxN2U1MzI5YmZiYjBhYjYyYjdlMTczMDhjODgiLCJwYWdlX2tleSI6IjJiZDdhZDQ2NWM0NmE3Y2Q5OTI4MTBmNjhmM2YzZDIwNmNhYjhiMDFmNTIxZGY1ZjFmMjg3Y2RjYzY5ZGZmY2YiLCJub25jZSI6ImE4N2Y3M2FhYTBjY2NiMTg2NmI1MzgzOTYwZmZhNjYwIn0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6MzYuMTc5WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--3da7d0a9c5221f87fa2c666cb9a091977967b411&target=profile",
+      "company_name": "Remote Talent Cloud"
     },
     {
-      "title": "Senior Software Engineer FullStack",
-      "link": "https://web3.career/senior-software-engineer-full-stack-ripple/156361",
-      "company_name": "Ripple",
-      "description": "engineer full stack senior"
+      "title": "Senior Software Engineer",
+      "link": "https://web3.career/senior-software-engineer-animocabrands/156569",
+      "company_name": "Animoca Brands Limited",
+      "description": "engineer senior dev"
     },
     {
-      "title": "Senior Fullstack Engineer AI Security",
-      "link": "https://web3.career/senior-fullstack-engineer-ai-security-zscaler/156347",
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
+    },
+    {
+      "title": "Senior Backend Platm Engineer – FinOps IAM Blockchain",
+      "link": "https://web3.career/senior-backend-platform-engineer-finops-iam-blockchain-moonshot/156565",
+      "company_name": "Moonshot",
+      "description": "iam engineer security backend"
+    },
+    {
+      "title": "Business Development Account Manager Freelance",
+      "link": "https://web3.career/business-development-account-manager-freelance-avantarte/156550",
+      "company_name": "Avant Arte",
+      "description": "account manager sales non tech"
+    },
+    {
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
       "company_name": "Zscaler",
-      "description": "ai engineer full stack"
+      "description": "engineer full stack dev"
     },
     {
-      "title": "Senior Blockchain Developer",
-      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
-      "company_name": "Lemon.io",
-      "description": "dev senior blockchain"
+      "title": "Senior Smart Contract Engineer — Ihsan Gold Token",
+      "link": "https://web3.career/senior-smart-contract-engineer-ihsan-gold-token-ihsan/155626",
+      "company_name": "Ihsan",
+      "description": "engineer senior ethereum"
     },
     {
-      "title": "BackEnd Developer Miami FL",
-      "link": "https://web3.career/backend-developer-miami-fl-coinroutes/156309",
-      "company_name": "CoinRoutes",
-      "description": "backend dev aws"
+      "title": "Founding Frontend Engineer",
+      "link": "https://web3.career/founding-frontend-engineer-nexa/156522",
+      "company_name": "Nexa",
+      "description": "founding member engineer front end"
     },
     {
       "title": "Senior Software Engineer I",
       "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
       "company_name": "Zinnia",
       "description": "engineer senior dev"
+    },
+    {
+      "title": "Creative Strategist Copywriter Consumer",
+      "link": "https://web3.career/creative-strategist-copywriter-consumer-kraken/156500",
+      "company_name": "Kraken",
+      "description": "copywriting non tech crypto"
     },
     {
       "title": "Engineering Director Mobile Web3",
@@ -71,16 +95,10 @@
       "description": "executive front end blockchain"
     },
     {
-      "title": "Software Engineer II React Native Consumer Growth",
-      "link": "https://web3.career/software-engineer-ii-react-native-consumer-growth-kraken/156290",
-      "company_name": "Kraken",
-      "description": "growth engineer react native"
-    },
-    {
-      "title": "Senior Software Engineer – Developer Platm",
-      "link": "https://web3.career/senior-software-engineer-developer-platform-alpaca/156263",
-      "company_name": "Alpaca",
-      "description": "dev engineer senior"
+      "title": "Staff Engineer I",
+      "link": "https://web3.career/staff-engineer-i-inmobi/151206",
+      "company_name": "Inmobi",
+      "description": "engineer aws react"
     },
     {
       "title": "Senior FullStack Engineer Internal Tools",
@@ -93,18 +111,6 @@
       "link": "https://web3.career/front-end-engineer-institutional-blockchain/98051",
       "company_name": "Blockchain",
       "description": "engineer front end blockchain"
-    },
-    {
-      "title": "Senior Software Engineer Mobile React Native iOS Android",
-      "link": "https://web3.career/senior-software-engineer-mobile-react-native-ios-android-bitgo/155364",
-      "company_name": "Bitgo",
-      "description": "android mobile engineer"
-    },
-    {
-      "title": "Senior Software Engineer Mobile Backend",
-      "link": "https://web3.career/senior-software-engineer-mobile-backend-bitgo/110782",
-      "company_name": "Bitgo",
-      "description": "backend engineer mobile"
     }
   ]
 }

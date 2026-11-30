@@ -1,8 +1,8 @@
 {
   "skill": "go",
   "label": "Go",
-  "count": 4,
-  "updated_at": "2026-11-23T17:43:13.762757+00:00",
+  "count": 5,
+  "updated_at": "2026-11-30T18:46:20.909842+00:00",
   "jobs": [
     {
       "title": "Senior Backend Developer – Go & Kubernetes",
@@ -27,6 +27,12 @@
       "description": "YGO.ai is a VC-funded AI tourism platform looking for a Team Lead for one of our product engineering pods: a hands-on engineer who uses AI to ship fast and acts as the face of their pod towards clients and leadership. IMPORTANT: This is not a traditional coding role. You’ll use Claude Code and other AI...",
       "link": "https://berlinstartupjobs.com/engineering/team-lead-product-engineering-hands-on-ygo/",
       "company_name": "YGO"
+    },
+    {
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=60aa76251e24486246a5f45f50d422ba1bf4f7264cdb48915b4704aec4e40b1c&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6Ijk5YTQyODVhZDQwZThmZDhhZDliNzgxYWIzMmNhMjg0ZDI3MzMxZTA5MWM1YzhiMTg1NjZhZGZlOTE3MDI2NmEiLCJwYWdlX2tleSI6IjYwYWE3NjI1MWUyNDQ4NjI0NmE1ZjQ1ZjUwZDQyMmJhMWJmNGY3MjY0Y2RiNDg5MTViNDcwNGFlYzRlNDBiMWMiLCJub25jZSI6ImE5MmQ2MGUzOWRhZWY1NDliMWY0ODA0NDViNmMyNzdlIn0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6MjAuMjQyWiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--3973a07387f23f03b9d928a5a8a5f0d7232dee68&target=profile",
+      "company_name": "Remote Talent Cloud"
     }
   ]
 }

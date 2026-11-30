@@ -2,7 +2,7 @@
   "skill": "javascript",
   "label": "JavaScript",
   "count": 17,
-  "updated_at": "2026-11-23T17:43:10.477135+00:00",
+  "updated_at": "2026-11-30T18:46:13.534107+00:00",
   "jobs": [
     {
       "title": "Senior Backend Developer – Go & Kubernetes",
@@ -17,22 +17,34 @@
       "company_name": "DATATRONiQ"
     },
     {
-      "title": "Senior Offensive Security Pentester Crypto and Digital Assets Senior Vice President",
-      "link": "https://web3.career/senior-offensive-security-pentester-crypto-and-digital-assets-senior-vice-president-citi/156402",
-      "company_name": "Citi",
-      "description": "finance non tech security"
-    },
-    {
-      "title": "Senior Software Development Engineer",
-      "link": "https://web3.career/senior-software-development-engineer-zscaler/106335",
-      "company_name": "Zscaler",
+      "title": "Senior Software Engineer",
+      "link": "https://web3.career/senior-software-engineer-animocabrands/156569",
+      "company_name": "Animoca Brands Limited",
       "description": "engineer senior dev"
     },
     {
-      "title": "Solutions Associate",
-      "link": "https://web3.career/solutions-associate-allium/156332",
-      "company_name": "Allium",
-      "description": "blockchain ethereum javascript"
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
+    },
+    {
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
+      "company_name": "Zscaler",
+      "description": "engineer full stack dev"
+    },
+    {
+      "title": "Software Engineer Node",
+      "link": "https://web3.career/software-engineer-node-matterlabs/156546",
+      "company_name": "Matter Labs",
+      "description": "engineer javascript node"
+    },
+    {
+      "title": "Founding Frontend Engineer",
+      "link": "https://web3.career/founding-frontend-engineer-nexa/156522",
+      "company_name": "Nexa",
+      "description": "founding member engineer front end"
     },
     {
       "title": "Staff Software Engineer",
@@ -41,16 +53,22 @@
       "description": "engineer dev aws"
     },
     {
+      "title": "Staff Engineer",
+      "link": "https://web3.career/staff-engineer-zinnia/156505",
+      "company_name": "Zinnia",
+      "description": "engineer aws docker"
+    },
+    {
       "title": "Senior Software Engineer I",
       "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
       "company_name": "Zinnia",
       "description": "engineer senior dev"
     },
     {
-      "title": "Software Engineer II React Native Consumer Growth",
-      "link": "https://web3.career/software-engineer-ii-react-native-consumer-growth-kraken/156290",
-      "company_name": "Kraken",
-      "description": "growth engineer react native"
+      "title": "Consultant Global Business Operations",
+      "link": "https://web3.career/consultant-global-business-operations-inmobi/156484",
+      "company_name": "Inmobi",
+      "description": "consulting operations javascript"
     },
     {
       "title": "FrontEnd Engineer Institutional",
@@ -65,46 +83,28 @@
       "description": "engineer bitcoin blockchain"
     },
     {
+      "title": "Systems Build Intern Waterloo University 4+ only",
+      "link": "https://web3.career/systems-build-intern-waterloo-university-year-4-only-brave/156466",
+      "company_name": "Brave",
+      "description": "intern entry level crypto"
+    },
+    {
+      "title": "Software Development Intern Waterloo University Web3 Core",
+      "link": "https://web3.career/software-development-intern-waterloo-university-web3-core-brave/156465",
+      "company_name": "Brave",
+      "description": "intern entry level dev"
+    },
+    {
       "title": "Senior Software Engineer Mobile React Native iOS Android",
       "link": "https://web3.career/senior-software-engineer-mobile-react-native-ios-android-bitgo/155364",
       "company_name": "Bitgo",
       "description": "android mobile engineer"
     },
     {
-      "title": "Blockchain Technical Lead",
-      "link": "https://web3.career/blockchain-technical-lead-pipercompanies/156223",
-      "company_name": "Piper Companies",
-      "description": "lead tech lead blockchain"
-    },
-    {
-      "title": "Software Engineer II Frontend Developer Platm",
-      "link": "https://web3.career/software-engineer-ii-frontend-developer-platform-kraken/156175",
-      "company_name": "Kraken",
-      "description": "dev engineer front end"
-    },
-    {
-      "title": "Full Stack Engineer Growth Experimentation – Krak",
-      "link": "https://web3.career/full-stack-engineer-growth-experimentation-krak-kraken/156089",
-      "company_name": "Kraken",
-      "description": "growth engineer full stack"
-    },
-    {
-      "title": "Software Engineering Intern Waterloo University Winter Session",
-      "link": "https://web3.career/software-engineering-intern-waterloo-university-winter-session-brave/156061",
-      "company_name": "Brave",
-      "description": "intern entry level dev"
-    },
-    {
-      "title": "Solutions Engineer",
-      "link": "https://web3.career/solutions-engineer-bitgo/149986",
-      "company_name": "Bitgo",
-      "description": "engineer bitcoin blockchain"
-    },
-    {
-      "title": "Techical Support",
-      "link": "https://web3.career/techical-support-binance/155976",
-      "company_name": "Binance",
-      "description": "customer support aws blockchain"
+      "title": "Senior Offensive Security Pentester Crypto and Digital Assets Senior Vice President",
+      "link": "https://web3.career/senior-offensive-security-pentester-crypto-and-digital-assets-senior-vice-president-citi/156402",
+      "company_name": "Citi",
+      "description": "finance non tech security"
     }
   ]
 }

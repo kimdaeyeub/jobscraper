@@ -1,9 +1,21 @@
 {
   "skill": "ruby",
   "label": "Ruby",
-  "count": 15,
-  "updated_at": "2026-11-23T17:43:21.721451+00:00",
+  "count": 16,
+  "updated_at": "2026-11-30T18:46:30.498135+00:00",
   "jobs": [
+    {
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=f11a61404d9b38802eb1b9dfb7a7a1faca04fd0aa48c1d5359ad23f559e57dbc&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6ImJkODdiZWE4YjZjY2YzYjlhODU3OGEzMWNiMTkyMWUwODgwYmYzNjkzNTFjMWRlZDZhZTc0YjcyMWJhM2I4ODciLCJwYWdlX2tleSI6ImYxMWE2MTQwNGQ5YjM4ODAyZWIxYjlkZmI3YTdhMWZhY2EwNGZkMGFhNDhjMWQ1MzU5YWQyM2Y1NTllNTdkYmMiLCJub25jZSI6IjdlYzEwNDU3ZjdmMWM4YzZjYWE0ZTFhN2ExYzlmYmFhIn0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDY6MzAuMDExWiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--74c502482c17e542221b82b4bafb93c96984945e&target=profile",
+      "company_name": "Remote Talent Cloud"
+    },
+    {
+      "title": "Systems Build Intern Waterloo University 4+ only",
+      "link": "https://web3.career/systems-build-intern-waterloo-university-year-4-only-brave/156466",
+      "company_name": "Brave",
+      "description": "intern entry level crypto"
+    },
     {
       "title": "Blockchain Security Engineer Bridge",
       "link": "https://web3.career/blockchain-security-engineer-bridge-bridge/156449",
@@ -87,12 +99,6 @@
       "link": "https://web3.career/software-engineer-mid-level-l2-geckoterminal-coingecko/148450",
       "company_name": "CoinGecko",
       "description": "layer 2 engineer dev"
-    },
-    {
-      "title": "Senior Threat Researcher Threatlabz",
-      "link": "https://web3.career/senior-threat-researcher-threatlabz-zscaler/148438",
-      "company_name": "Zscaler",
-      "description": "research senior ruby"
     }
   ]
 }

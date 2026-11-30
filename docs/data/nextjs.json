@@ -2,8 +2,20 @@
   "skill": "nextjs",
   "label": "Next.js",
   "count": 15,
-  "updated_at": "2026-11-23T17:43:37.562464+00:00",
+  "updated_at": "2026-11-30T18:46:59.040511+00:00",
   "jobs": [
+    {
+      "title": "Senior Software Engineer",
+      "link": "https://web3.career/senior-software-engineer-animocabrands/156569",
+      "company_name": "Animoca Brands Limited",
+      "description": "engineer senior dev"
+    },
+    {
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
+      "company_name": "Zscaler",
+      "description": "engineer full stack dev"
+    },
     {
       "title": "Senior Software Engineer I",
       "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
@@ -81,18 +93,6 @@
       "link": "https://web3.career/full-stack-software-engineer-growth-ondofinance/152719",
       "company_name": "Ondo Finance",
       "description": "growth engineer full stack"
-    },
-    {
-      "title": "Intermediate Software Engineer Fullstack",
-      "link": "https://web3.career/intermediate-software-engineer-fullstack-kast/152695",
-      "company_name": "Kast",
-      "description": "engineer full stack dev"
-    },
-    {
-      "title": "Senior Web Engineer Perps",
-      "link": "https://web3.career/senior-web-engineer-perps-polymarket/152648",
-      "company_name": "Polymarket",
-      "description": "engineer senior crypto"
     }
   ]
 }

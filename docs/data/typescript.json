@@ -1,9 +1,15 @@
 {
   "skill": "typescript",
   "label": "TypeScript",
-  "count": 19,
-  "updated_at": "2026-11-23T17:43:11.745111+00:00",
+  "count": 20,
+  "updated_at": "2026-11-30T18:46:14.310502+00:00",
   "jobs": [
+    {
+      "title": "Senior Developer:in (w/m/d)",
+      "description": "Senior Developer:in (w/m/d) — Plattform · hybrid, remote-first Landvergnügen bringt Reisemobil-Reisende und Gastgeber:innen auf Bauernhöfen zusammen in einem etablierten Einladungskonzept (seit 15 Jahren). Das Konzept besteht aus einer Buchungs-Plattform mit eigener App und Backend-Diensten für Gastgeberbetriebe. Wir bauen unser Inhouse-Dev-Team auf und suchen dich als Senior Developer:in für die Weiterentwicklung der Plattform auf Basis eines...",
+      "link": "https://berlinstartupjobs.com/engineering/senior-developerin-w-m-d-landvergnugen-gmbh/",
+      "company_name": "Landvergnügen"
+    },
     {
       "title": "Senior Backend Developer – Go & Kubernetes",
       "description": "DATATRONiQ ist ein Deep-Tech-Startup aus Deutschland für Industrial IoT und Edge AI. Als Senior Backend Developer baust Du die Go-Services für unsere Plattform. Sie reichen vom Datenstrom aus der Produktion bis zur Inferenz am Edge. Dein Code nimmt Telemetrie aus laufenden Maschinenparks auf, stößt ML-Pipelines an und liefert Erkenntnisse an das Dashboard. Alles läuft auf...",
@@ -29,58 +35,40 @@
       "company_name": "Climatiq"
     },
     {
-      "title": "Staff Software Engineer AI Platm",
-      "link": "https://web3.career/staff-software-engineer-ai-platform-ripple/156370",
-      "company_name": "Ripple",
-      "description": "ai engineer dev"
-    },
-    {
-      "title": "Senior Software Engineer .NET C#",
-      "link": "https://web3.career/senior-software-engineer-net-c-ripple/156362",
-      "company_name": "Ripple",
-      "description": "c c sharp c plus plus"
-    },
-    {
-      "title": "Senior Fullstack Engineer AI Security",
-      "link": "https://web3.career/senior-fullstack-engineer-ai-security-zscaler/156347",
-      "company_name": "Zscaler",
-      "description": "ai engineer full stack"
-    },
-    {
-      "title": "Senior Software Development Engineer",
-      "link": "https://web3.career/senior-software-development-engineer-zscaler/106335",
-      "company_name": "Zscaler",
+      "title": "Senior Software Engineer",
+      "link": "https://web3.career/senior-software-engineer-animocabrands/156569",
+      "company_name": "Animoca Brands Limited",
       "description": "engineer senior dev"
     },
     {
-      "title": "Forward Deployed Engineer Payments",
-      "link": "https://web3.career/forward-deployed-engineer-payments-polygonlabs/156345",
-      "company_name": "Polygon Labs",
-      "description": "engineer blockchain crypto"
+      "title": "Technical Lead Blockchain",
+      "link": "https://web3.career/technical-lead-blockchain-versana/156567",
+      "company_name": "Versana",
+      "description": "lead tech lead blockchain"
     },
     {
-      "title": "Senior Blockchain Developer",
-      "link": "https://web3.career/senior-blockchain-developer-lemon-io/156323",
-      "company_name": "Lemon.io",
-      "description": "dev senior blockchain"
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
+      "company_name": "Zscaler",
+      "description": "engineer full stack dev"
     },
     {
-      "title": "BackEnd Developer Miami FL",
-      "link": "https://web3.career/backend-developer-miami-fl-coinroutes/156309",
-      "company_name": "CoinRoutes",
-      "description": "backend dev aws"
+      "title": "PreSales Solutions Engineer Product Integrations",
+      "link": "https://web3.career/pre-sales-solutions-engineer-product-integrations-zama-sas/156524",
+      "company_name": "Zama SAS",
+      "description": "integration engineer sales"
     },
     {
-      "title": "Senior Blockchain Security Engineer",
-      "link": "https://web3.career/senior-blockchain-security-engineer-rain/156304",
-      "company_name": "Rain",
-      "description": "engineer security senior"
+      "title": "Senior Smart Contract Engineer — Ihsan Gold Token",
+      "link": "https://web3.career/senior-smart-contract-engineer-ihsan-gold-token-ihsan/155626",
+      "company_name": "Ihsan",
+      "description": "engineer senior ethereum"
     },
     {
-      "title": "Engineering Manager Agents NYC MIA",
-      "link": "https://web3.career/engineering-manager-agents-nyc-mia-crossmint/156302",
-      "company_name": "Crossmint",
-      "description": "engineering manager engineer blockchain"
+      "title": "Founding Frontend Engineer",
+      "link": "https://web3.career/founding-frontend-engineer-nexa/156522",
+      "company_name": "Nexa",
+      "description": "founding member engineer front end"
     },
     {
       "title": "Staff Software Engineer",
@@ -89,34 +77,52 @@
       "description": "engineer dev aws"
     },
     {
+      "title": "Staff Engineer",
+      "link": "https://web3.career/staff-engineer-zinnia/156505",
+      "company_name": "Zinnia",
+      "description": "engineer aws docker"
+    },
+    {
       "title": "Senior Software Engineer I",
       "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
       "company_name": "Zinnia",
       "description": "engineer senior dev"
     },
     {
-      "title": "AI Platm Engineer",
-      "link": "https://web3.career/ai-platform-engineer-polygonlabs/156291",
-      "company_name": "Polygon Labs",
-      "description": "ai engineer blockchain"
-    },
-    {
-      "title": "Software Engineer II React Native Consumer Growth",
-      "link": "https://web3.career/software-engineer-ii-react-native-consumer-growth-kraken/156290",
-      "company_name": "Kraken",
-      "description": "growth engineer react native"
-    },
-    {
-      "title": "Senior Software Engineer – Developer Platm",
-      "link": "https://web3.career/senior-software-engineer-developer-platform-alpaca/156263",
-      "company_name": "Alpaca",
-      "description": "dev engineer senior"
-    },
-    {
       "title": "Senior FullStack Engineer Internal Tools",
       "link": "https://web3.career/senior-full-stack-engineer-internal-tools-alpaca/106289",
       "company_name": "Alpaca",
       "description": "engineer full stack senior"
+    },
+    {
+      "title": "FrontEnd Engineer Institutional",
+      "link": "https://web3.career/front-end-engineer-institutional-blockchain/98051",
+      "company_name": "Blockchain",
+      "description": "engineer front end blockchain"
+    },
+    {
+      "title": "Web3 Core Engineer",
+      "link": "https://web3.career/web3-core-engineer-brave/99368",
+      "company_name": "Brave",
+      "description": "engineer bitcoin blockchain"
+    },
+    {
+      "title": "Systems Build Intern Waterloo University 4+ only",
+      "link": "https://web3.career/systems-build-intern-waterloo-university-year-4-only-brave/156466",
+      "company_name": "Brave",
+      "description": "intern entry level crypto"
+    },
+    {
+      "title": "Software Development Intern Waterloo University Web3 Core",
+      "link": "https://web3.career/software-development-intern-waterloo-university-web3-core-brave/156465",
+      "company_name": "Brave",
+      "description": "intern entry level dev"
+    },
+    {
+      "title": "Senior Software Engineer Mobile React Native iOS Android",
+      "link": "https://web3.career/senior-software-engineer-mobile-react-native-ios-android-bitgo/155364",
+      "company_name": "Bitgo",
+      "description": "android mobile engineer"
     }
   ]
 }

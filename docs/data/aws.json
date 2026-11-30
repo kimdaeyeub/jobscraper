@@ -2,97 +2,97 @@
   "skill": "aws",
   "label": "AWS",
   "count": 15,
-  "updated_at": "2026-11-23T17:44:02.053945+00:00",
+  "updated_at": "2026-11-30T18:47:31.072396+00:00",
   "jobs": [
     {
-      "title": "Software Engineer II Blockchain",
-      "link": "https://web3.career/software-engineer-ii-blockchain-circle/156450",
-      "company_name": "Circle",
-      "description": "engineer dev blockchain"
+      "title": "Inside Sales Manager Cloud Services UK I",
+      "link": "https://web3.career/inside-sales-manager-cloud-services-uk-i-impossiblecloud/156562",
+      "company_name": "Impossible Cloud",
+      "description": "cloud engineer engineer sales"
     },
     {
-      "title": "Solutions Engineer Americas",
-      "link": "https://web3.career/solutions-engineer-americas-ondofinance/156419",
+      "title": "Staff DevOps Engineer AI Security",
+      "link": "https://web3.career/staff-devops-engineer-ai-security-zscaler/156548",
+      "company_name": "Zscaler",
+      "description": "ai devops engineer"
+    },
+    {
+      "title": "Sr. Staff Software Engineer FullStack",
+      "link": "https://web3.career/sr-staff-software-engineer-full-stack-zscaler/156547",
+      "company_name": "Zscaler",
+      "description": "engineer full stack dev"
+    },
+    {
+      "title": "IT Senior DevSecOps Engineer London",
+      "link": "https://web3.career/it-senior-devsecops-engineer-london-b2c2/156538",
+      "company_name": "B2c2",
+      "description": "engineer senior aws"
+    },
+    {
+      "title": "Senior Product Designer Consumer Mobile",
+      "link": "https://web3.career/senior-product-designer-consumer-mobile-ondofinance/156537",
       "company_name": "Ondo Finance",
-      "description": "engineer aws blockchain"
+      "description": "product designer design non tech"
     },
     {
-      "title": "DevOps Tech Lead",
-      "link": "https://web3.career/devops-tech-lead-r3/156418",
-      "company_name": "R3",
-      "description": "devops lead tech lead"
+      "title": "Senior Rust Engineer Privacy",
+      "link": "https://web3.career/senior-rust-engineer-privacy-helius/156534",
+      "company_name": "Helius",
+      "description": "engineer rust senior"
     },
     {
-      "title": "Staff GRC Program Manager",
-      "link": "https://web3.career/staff-grc-program-manager-ripple/156369",
-      "company_name": "Ripple",
-      "description": "executive aws crypto"
+      "title": "Blockchain Infrastructure Engineer",
+      "link": "https://web3.career/blockchain-infrastructure-engineer-deltasystem-amp-software-inc/156519",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
     },
     {
-      "title": "Senior Staff Security Engineer Product Security",
-      "link": "https://web3.career/senior-staff-security-engineer-product-security-ripple/156367",
-      "company_name": "Ripple",
-      "description": "engineer security senior"
+      "title": "Infrastructure Engineer Blockchain Expertise",
+      "link": "https://web3.career/infrastructure-engineer-blockchain-expertise-deltasystem-amp-software-inc/156518",
+      "company_name": "Delta System &amp; Software, Inc.",
+      "description": "infrastructure engineer blockchain"
     },
     {
-      "title": "Senior Staff Security Engineer AI Security",
-      "link": "https://web3.career/senior-staff-security-engineer-ai-security-ripple/156366",
-      "company_name": "Ripple",
-      "description": "ai engineer security"
+      "title": "Principal Security Engineer Detection Response",
+      "link": "https://web3.career/principal-security-engineer-detection-response-circle/156516",
+      "company_name": "Circle",
+      "description": "engineer executive security"
     },
     {
-      "title": "Senior Staff Security Engineer AI Security",
-      "link": "https://web3.career/senior-staff-security-engineer-ai-security-ripple/156365",
-      "company_name": "Ripple",
-      "description": "ai engineer security"
-    },
-    {
-      "title": "Senior Software Engineer RippleX Platm",
-      "link": "https://web3.career/senior-software-engineer-ripplex-platform-ripple/156363",
-      "company_name": "Ripple",
-      "description": "engineer senior dev"
-    },
-    {
-      "title": "Senior Software Engineer FullStack",
-      "link": "https://web3.career/senior-software-engineer-full-stack-ripple/156361",
-      "company_name": "Ripple",
-      "description": "engineer full stack senior"
-    },
-    {
-      "title": "Staff Cloud Architect",
-      "link": "https://web3.career/staff-cloud-architect-ripple/156359",
-      "company_name": "Ripple",
-      "description": "cloud engineer engineer architecture"
-    },
-    {
-      "title": "Senior Cloud Architect",
-      "link": "https://web3.career/senior-cloud-architect-ripple/156358",
-      "company_name": "Ripple",
-      "description": "cloud engineer engineer architecture"
-    },
-    {
-      "title": "Tech Lead Engineering Manager AI Detection and Response",
-      "link": "https://web3.career/tech-lead-engineering-manager-ai-detection-and-response-zscaler/156349",
+      "title": "Escalation Engineer Cloud",
+      "link": "https://web3.career/escalation-engineer-cloud-zscaler/152078",
       "company_name": "Zscaler",
-      "description": "engineering manager engineer ai"
+      "description": "cloud engineer engineer aws"
     },
     {
-      "title": "Senior Fullstack Engineer AI Security",
-      "link": "https://web3.career/senior-fullstack-engineer-ai-security-zscaler/156347",
+      "title": "Director Professional Services Consulting",
+      "link": "https://web3.career/director-professional-services-consulting-zscaler/154283",
       "company_name": "Zscaler",
-      "description": "ai engineer full stack"
+      "description": "consulting executive aws"
     },
     {
-      "title": "Senior Staff Software Development Engineer",
-      "link": "https://web3.career/senior-staff-software-development-engineer-zscaler/106338",
+      "title": "Senior Technical Success Manager",
+      "link": "https://web3.career/senior-technical-success-manager-zscaler/145190",
       "company_name": "Zscaler",
-      "description": "engineer senior dev"
+      "description": "sales non tech senior"
     },
     {
-      "title": "Data Engineer III",
-      "link": "https://web3.career/data-engineer-iii-zinnia/156346",
+      "title": "Staff Software Engineer",
+      "link": "https://web3.career/staff-software-engineer-zinnia/144788",
       "company_name": "Zinnia",
-      "description": "data science engineer aws"
+      "description": "engineer dev aws"
+    },
+    {
+      "title": "Staff Engineer",
+      "link": "https://web3.career/staff-engineer-zinnia/156505",
+      "company_name": "Zinnia",
+      "description": "engineer aws docker"
+    },
+    {
+      "title": "Senior Software Engineer I",
+      "link": "https://web3.career/senior-software-engineer-i-zinnia/142782",
+      "company_name": "Zinnia",
+      "description": "engineer senior dev"
     }
   ]
 }

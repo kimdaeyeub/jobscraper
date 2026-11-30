@@ -1,9 +1,15 @@
 {
   "skill": "graphql",
   "label": "GraphQL",
-  "count": 3,
-  "updated_at": "2026-11-23T17:44:19.494112+00:00",
+  "count": 4,
+  "updated_at": "2026-11-30T18:47:52.349840+00:00",
   "jobs": [
+    {
+      "title": "Remote Customer Support - $20/hr+",
+      "description": "Work from home as a Customer Support Specialist - earn $20/hr+ with full-time & part-time remote opportunities.",
+      "link": "https://weworkremotely.com/listing_ads/13/click?pk=e08309afc8e15117f9fae966161e3d1f450d40606fe562205ad340783c466c36&t=eyJfcmFpbHMiOnsiZGF0YSI6eyJsaXN0aW5nX2FkX2lkIjoxMywiZXZlbnQiOiJjbGljayIsInRhcmdldCI6InByb2ZpbGUiLCJ0cmFja2VyX2RpZ2VzdCI6IjM3NGNjYmY4N2QxZmViOWExODkwOWNjZWVkNzc3MTliNTNhZTg5ZWRjYTNiYzcyY2YzZDYyNjNkNWMxMjUwMGUiLCJwYWdlX2tleSI6ImUwODMwOWFmYzhlMTUxMTdmOWZhZTk2NjE2MWUzZDFmNDUwZDQwNjA2ZmU1NjIyMDVhZDM0MDc4M2M0NjZjMzYiLCJub25jZSI6Ijc5MWYwMDI5OTk4NWJkZDNjZTY2NjA1MTllZWNkNmQzIn0sImV4cCI6IjIwMjYtMTItMDFUMDY6NDc6NTEuOTI1WiIsInB1ciI6Imxpc3RpbmdfYWRfdHJhY2tpbmc6Y2xpY2sifX0%3D--840f0cc3aa0a29660ac14314dab3035e97584872&target=profile",
+      "company_name": "Remote Talent Cloud"
+    },
     {
       "title": "GraphQL GCP Blockchain",
       "link": "https://web3.career/graphql-gcp-blockchain-vytwotechnologiesinc/149301",
